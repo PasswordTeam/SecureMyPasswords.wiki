@@ -1,4 +1,4 @@
-## Creators of SecureMyPasswords 
+# Creators of SecureMyPasswords 
 
 ### Victor Jodar
 Email: vjodar@hawaii.edu  
