@@ -17,7 +17,7 @@
 ## List Accounts page
 ![List Accounts page](https://github.com/PasswordTeam/SecureMyPasswords/blob/master/screenshots/listAccounts.jpg)
 * View all existing stored accounts on this page.
-* You view each account's Website and login, but account passwords are hidden. Copy passwords using the button below.
+* You view each account's Website and login, but account passwords are hidden. Copy passwords to your clipboard using the button below.
 * You can also edit existing accounts to change their website, account username, or account password with the "Edit" button.
 
 ## Password Generator
