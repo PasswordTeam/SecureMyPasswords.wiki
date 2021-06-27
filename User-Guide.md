@@ -2,7 +2,7 @@
 1. Clone or download code from the GitHub repository  
 2. Navigate to the `\app` directory on a Command Prompt or Terminal  
 3. Run `npm install` to install dependencies  
-4. Run `npm meteor run start` to initialize and start the program  
+4. Run `npm meteor run start` to initialize and start the application  
 5. Go to `http://localhost:3000/` on a web browser to being  
 
 # SecureMyPasswords Quick Start Guide
