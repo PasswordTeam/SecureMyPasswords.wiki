@@ -24,3 +24,18 @@
 ![Password Generator page](https://github.com/PasswordTeam/SecureMyPasswords/blob/master/screenshots/passwordGenerator.jpg)
 ![Generated Password example](https://github.com/PasswordTeam/SecureMyPasswords/blob/master/screenshots/generatedPassword.jpg)
 * Generate a secure password up to  25 characters in length with the option for adding capital letters, numbers, and special characters.
+
+## Disclaimer
+* Although SecureMyPasswords accounts are encrypted on the database, all accounts usernames and passwords stored on the application are accessible
+ through MongoDB Collections on the computer or server hosting the application. Be sure to only allow system administrators to operate hosting computer/server.
+
+## Copyright Licensing
+MIT License
+
+Copyright © 2021
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (SecureMyPasswords), to deal in SecureMyPasswords without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+SECUREMYPASSWORDS IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH SECUREMYPASSWORDS OR THE USE OR OTHER DEALINGS IN SECUREMYPASSWORDS.
